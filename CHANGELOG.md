@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.10] - 2026-12-09
+### Fixed
+- Support Drupal Canvas 1.14: require `drupal/canvas` `^1.14` and install the Canvas AI Legacy submodule (`canvas_ai_legacy`) with its optional config, where the Canvas AI orchestrator agents the Figma agent modes are built on moved ([#3638926](https://git.drupalcode.org/project/varbase_ai_figma_base/-/work_items/3638926)).
+### Changed
+- Update the version badge to `1.0.10` in `README.md`.
+
 ## [1.0.9] - 2026-11-25
 ### Changed
 - Use caret constraints and allow Drupal 11.4 and later and Drupal 12 in Varbase AI Figma Base recipe ([#3638922](https://git.drupalcode.org/project/varbase_ai_figma_base/-/work_items/3638922)).
@@ -94,7 +100,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release of the Varbase AI Figma Base recipe: applies Varbase AI Base, installs `ai_figma` + `varbase_ai_figma` + Context Control Center (`ai_context`) + `ai_agent_modes`, wires the Canvas AI Orchestrator's tool list, and grants Figma/Canvas AI permissions to the Site Admin, Content Admin, and Content Editor roles instead of leaving them admin-only.
 
-[Unreleased]: https://git.drupalcode.org/project/varbase_ai_figma_base/-/compare/1.0.9...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/varbase_ai_figma_base/-/compare/1.0.10...1.0.x
+[1.0.10]: https://git.drupalcode.org/project/varbase_ai_figma_base/-/compare/1.0.9...1.0.10
 [1.0.9]: https://git.drupalcode.org/project/varbase_ai_figma_base/-/compare/1.0.8...1.0.9
 [1.0.8]: https://git.drupalcode.org/project/varbase_ai_figma_base/-/compare/1.0.7...1.0.8
 [1.0.7]: https://git.drupalcode.org/project/varbase_ai_figma_base/-/compare/1.0.6...1.0.7
