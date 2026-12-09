@@ -41,3 +41,13 @@ Feature: The Varbase AI Figma Base recipe sets up the AI Figma stack
     Then the "drupal page heading" element should contain text "Status report"
      And I should see "AI Figma"
      And I the page should not have PHP errors
+
+  # Drupal Canvas 1.14 moved the orchestrator and its agents into Canvas AI
+  # Legacy; the recipe installs it so its agent modes and tools have them.
+  Scenario: The Canvas AI orchestrator and the Figma agent modes are in place
+    When I navigate to "/admin/modules"
+    Then I should see "Drupal Canvas AI Legacy"
+    When I navigate to "/admin/config/ai/agent-modes"
+    Then I should see "Build a page from Figma"
+     And I should see "Build a full page"
+     And I the page should not have PHP errors

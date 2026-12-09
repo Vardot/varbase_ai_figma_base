@@ -52,6 +52,12 @@ install:
   - key
   - easy_encryption
   - canvas_ai
+  # Drupal Canvas 1.14 moved the orchestrator chat and its agents
+  # (canvas_ai_orchestrator, canvas_page_builder_agent and the rest) out of
+  # canvas_ai into this deprecated submodule. The Figma agent modes and the
+  # orchestrator tools below are built on them, so install it.
+  # @see https://www.drupal.org/node/3628747
+  - canvas_ai_legacy
   - ai_figma
   - varbase_ai_figma
   - ai_agent_modes
@@ -59,6 +65,9 @@ config:
   strict: false
   import:
     ai_context: '*'
+    # Canvas AI Legacy ships its agents as optional config, which a recipe
+    # only imports when asked to.
+    canvas_ai_legacy: '*'
     # The resolver's tuning (roles, weights, thresholds, exclusions) and the AI
     # Context items varbase_ai_figma teaches the agent. Editing this config is
     # how you change how the agent decides - no patch, no fork.
